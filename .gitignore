@@ -22,3 +22,6 @@ wheels/
 !*.tfvars.example
 crash.log
 *.tfplan
+
+# Generated output
+reports/
