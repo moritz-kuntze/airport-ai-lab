@@ -1,0 +1,7 @@
+[
+  {"flight": "LH 2091", "destination": "MUC", "scheduled": "07:35", "delay_min": "0", "gate": "A12"},
+  {"flight": "EW 7042", "destination": "STR", "scheduled": "08:10", "delay_min": "25", "gate": "B03"},
+  {"flight": "LH 2093", "destination": "MUC", "scheduled": "09:35", "delay_min": "", "gate": "A14"},
+  {"flight": "KL 1780", "destination": "AMS", "scheduled": "10:05", "delay_min": "40", "gate": "C07"},
+  {"flight": "DY 1101", "destination": "Oslo", "scheduled": "11:20", "delay_min": "0", "gate": "D02"}
+]
