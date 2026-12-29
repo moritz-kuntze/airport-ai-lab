@@ -10,4 +10,10 @@ State is local for now (moves to Azure Storage in Stage 3). Only run Terraform f
 ## Progress
 - [x] Phase 0 – Environment & tooling
 - [x] Terraform Lab 1 – Resource group and subscription budget
-- [ ] Python Lesson 1 – Departures board
+- [x] Phase 1 – Python fundamentals (Lessons 1–6)
+- [ ] Stage 3 – Walking skeleton (FastAPI, Docker, deployment to Azure)
+
+## Usage
+- `uv run airport-ai-lab report data/sample_flights.json` – daily report from a flight file
+- `uv run airport-ai-lab live` – aircraft around Hamburg Airport right now
+- `uv run airport-ai-lab settings` – active settings (secrets hidden)
