@@ -13,3 +13,11 @@ output "state_resource_group_name" {
 output "state_storage_account_name" {
   value = azurerm_storage_account.tfstate.name
 }
+
+output "github_ops_client_id" {
+  value = azuread_application.github_ops.client_id
+}
+
+output "tenant_id" {
+  value = data.azuread_client_config.current.tenant_id
+}

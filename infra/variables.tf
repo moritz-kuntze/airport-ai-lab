@@ -24,3 +24,13 @@ variable "monthly_budget_eur" {
     error_message = "Budget must be between 1 and 100."
   }
 }
+
+variable "ops_repo_oidc_subject_prefix" {
+  description = "OIDC subject prefix of the ops repository (immutable format), e.g. repo:owner@123/repo@456."
+  type        = string
+
+  validation {
+    condition     = can(regex("^repo:[^/]+@[0-9]+/[^/]+@[0-9]+$", var.ops_repo_oidc_subject_prefix))
+    error_message = "Use the immutable format repo:OWNER@OWNER-ID/REPO@REPO-ID."
+  }
+}
